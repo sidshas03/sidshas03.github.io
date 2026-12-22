@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 204" font-family="Arial, sans-serif">
+  <rect width="320" height="204" fill="#f6f8fb"/>
+  <text x="20" y="34" font-size="20" font-weight="700" fill="#17324d">Meridian</text>
+  <g font-size="13" fill="#17324d">
+    <rect x="20" y="58" width="100" height="40" rx="5" fill="#fff" stroke="#9db4ca"/><text x="70" y="83" text-anchor="middle">finance</text>
+    <rect x="20" y="130" width="100" height="40" rx="5" fill="#fff" stroke="#9db4ca"/><text x="70" y="155" text-anchor="middle">support</text>
+  </g>
+  <rect x="160" y="50" width="42" height="130" rx="5" fill="#17324d"/>
+  <text x="181" y="120" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">RLS</text>
+  <path d="M120 78H160M202 78H232" stroke="#2f8f5b" stroke-width="3"/>
+  <path d="M120 150H160M202 150H232" stroke="#c0392b" stroke-width="3" stroke-dasharray="5 4"/>
+  <text x="238" y="83" font-size="14" font-weight="700" fill="#2f8f5b">1 row</text>
+  <text x="238" y="155" font-size="14" font-weight="700" fill="#c0392b">0 rows</text>
+</svg>

@@ -1,9 +1,9 @@
 # Siddharthan P S
 
-Backend and Cloud Engineer focused on reliable data systems  
+Software Engineer, backend and data systems  
 Brooklyn, NY | Master's in Computer Engineering, New York University
 
-[LinkedIn](https://www.linkedin.com/in/ssiddharthan/) | [Portfolio](https://sidshas03.github.io/siddharthanps.github.io/) | [Email](mailto:sp8004@nyu.edu) | [Kaggle](https://www.kaggle.com/pssiddharthan) | [Cisco Community](https://community.cisco.com/t5/user/viewprofilepage/user-id/1473066)
+[LinkedIn](https://www.linkedin.com/in/ssiddharthan/) | [Portfolio](https://sidshas03.github.io/siddharthanps.github.io/) | [Email](mailto:siddharthan.ps@outlook.com) | [Kaggle](https://www.kaggle.com/pssiddharthan) | [Cisco Community](https://community.cisco.com/t5/user/viewprofilepage/user-id/1473066)
 
 I build systems that reduce manual work, improve data quality, and make operations easier to scale.
 
@@ -12,15 +12,12 @@ I build systems that reduce manual work, improve data quality, and make operatio
 - Saved **20 hours/month** by automating Slate-to-Salesforce workflows at NYU.
 - Improved reporting data quality by **30%** for internal program operations.
 - Built dashboards and reporting flows supporting **500+ student enrollments**.
-- Reduced deployment time from **2 hours to 15 minutes** through CI/CD improvements.
-- Helped maintain **99.9% uptime** for production GIS platforms on AWS.
+- Merged pull requests in **DuckDB, Apache Airflow and Apache Fineract**.
 
-## Core Strengths
+## Tech Stack
 
-- Backend and platform engineering with production ownership
-- Data and API automation across Python, SQL, Salesforce, and PostgreSQL
-- AWS infrastructure and infrastructure-as-code workflows with Terraform
-- CI/CD pipeline design and operational reliability improvements
+**Primary:** Python, Java, C++, SQL, PostgreSQL  
+**Also Used:** FastAPI, Spring Boot, SQLAlchemy, pandas, Apache Airflow, DuckDB, scikit-learn, PyTorch, LangGraph, AWS, Docker, Terraform, GitHub Actions, Tableau
 
 ## Experience
 
@@ -36,37 +33,25 @@ Teaching Assistant | New York, NY | Sep 2025 - Dec 2025
 - Led weekly recitations for 30+ students in Java and data structures.
 - Supported grading, debugging sessions, and office hours.
 
-**Scanpoint Geomatics Ltd**  
-DevOps Engineer | Ahmedabad, India | Jan 2021 - Dec 2023
+## Projects
 
-- Improved CI/CD pipelines using Docker, Jenkins, GitHub Actions, and Bitbucket Pipelines.
-- Managed AWS infrastructure with Terraform and Ansible, including monitoring and alerting for stable operations.
+- [Tally](https://github.com/sidshas03/tally) - Matches card settlements to ledger orders. 95.4% auto-matched at 99.73% precision on 93,656 held-out records.
+- [Arbiter](https://github.com/sidshas03/arbiter) - Finds the exact policy rules that contradict each other, using Z3.
+- [Inkmotor](https://github.com/sidshas03/inkmotor) - Recovers pen strokes from MNIST digits ([demo](https://sidshas03.github.io/inkmotor/)).
+- [Meridian](https://github.com/sidshas03/meridian-agent) - LLM agent with permissions enforced by Postgres row-level security.
+- [Assay](https://github.com/sidshas03/assay) - Checks 1,000 real receipts and sends the ones that don't add up to a person.
 
 ## Education
 
 - **Master's in Computer Engineering** - New York University
 - **Bachelor's in Information Technology** - SRM Institute of Science and Technology
 
-## Featured Project
+## Core Strengths
 
-### [DefaultRisk](https://github.com/sidshas03/defaultrisk)
-
-Terraform plan scanner that catches risky cloud defaults before deployment.
-
-- Focuses on security-impacting omitted defaults, not only explicit misconfigurations
-- Supports JSON and SARIF output for CI and security scanning workflows
-
-## Selected Projects
-
-- [CreditCardFraudDetection](https://github.com/sidshas03/CreditCardFraudDetection) - Fraud detection workflow built with PySpark, MLlib, and Flask.
-- [DeepGuard-Notebook](https://github.com/sidshas03/DeepGuard-Notebook) - Deepfake face detection using EfficientNet with supporting forensic analysis.
-- [LibraryManagementSystem](https://github.com/sidshas03/LibraryManagementSystem) - Role-based system for library operations, bookings, and reporting.
-
-## Tech Stack
-
-**Primary:** Python, SQL, AWS, Terraform, PostgreSQL  
-**Also Used:** Java, JavaScript, Docker, GitHub Actions, Salesforce, Tableau, Power BI, Flask, PySpark, TensorFlow, scikit-learn
+- Backend services and data systems
+- Data and API automation across Python, SQL, Salesforce, and PostgreSQL
+- Open source work in C++, Java and Python
 
 ## Open To
 
-Backend Engineer | Cloud/Platform Engineer | Data Engineer
+Software Engineer | Backend Engineer | Data Engineer
